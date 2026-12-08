@@ -1,0 +1,371 @@
+RESEARCH PAPER NOVELTY ASSESSMENT
+============================================================
+
+Assessment type: Preliminary semantic evidence analysis
+Candidate chunks analysed: 67
+Reference chunks searched: 1154
+Reference papers available: 12
+
+IMPORTANT INTERPRETATION
+------------------------------------------------------------
+Similarity scores indicate how semantically related two passages are. They are NOT novelty percentages and do not prove that a research contribution is original or non-original.
+This report only compares the uploaded candidate against the reference papers currently indexed by the system.
+
+REFERENCE-PAPER COMPARISONS
+============================================================
+
+1. Reference: GraphMind_Interactive_Novelty_Assessment_System_for_Accelerating_Scientific_Discovery.pdf
+   Strongest passage similarity: 0.8039
+
+   Evidence match 1
+   Similarity: 0.8039
+   Candidate page: Unknown
+   Reference page: 2
+   Candidate passage: n and affiliation bias, is an important area for further research. 53 8 Limitations Our study evaluates an LLM’s ability to assess novelty using a research paper’s title, abstract, and metadata. While the abstract provides a strong indication of a paper’s content and key findings, it may not fully...
+   Reference passage: o level: LLM-assisted scientiﬁc paper re- view. Other works focus on evaluating and re- viewing papers exclusively from their own content. PeerRead (Kang et al., 2018) includes a small sub- set with expert-annotated aspects such as clarity, impact, and originality. SciND (Gupta et al., 2024)...
+
+   Evidence match 2
+   Similarity: 0.7686
+   Candidate page: Unknown
+   Reference page: 1
+   Candidate passage: Recent studies have evaluated creativity, where novelty is an important aspect, of large language models (LLMs) primarily from a semantic perspective, using benchmarks from cognitive science. However, assessing the novelty in scholarly publications, a critical facet of evaluating LLMs as scientific...
+   Reference passage: Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations, pages 286–294 November 4-9, 2025 ©2025 Association for Computational Linguistics GraphMind: Interactive Novelty Assessment System for Accelerating Scientiﬁc Discovery Italo Luis da Silva,...
+
+   Evidence match 3
+   Similarity: 0.7424
+   Candidate page: Unknown
+   Reference page: 2
+   Candidate passage: review, particularly in high-prestige venues. Novel papers typically build upon existing research while introducing new ideas, methods, or insights, making novelty assessment heavily dependent on current and past trends in research. While LLMs have shown great capability in generating text and...
+   Reference passage: ort this functionality, we leverage a com- bination of existing tools to collect macro-level information. For instance, using the arXiv API, we can search for papers and retrieve their full La- TeX content. Additionally, the Semantic Scholar API4 allows us to access metadata, citation infor-...
+
+
+2. Reference: NovBench_Evaluating_Large_Language_Models_on_Academic_Paper_Novelty_Assessment.pdf
+   Strongest passage similarity: 0.8005
+
+   Evidence match 1
+   Similarity: 0.8005
+   Candidate page: Unknown
+   Reference page: 1
+   Candidate passage: ., 2023) fine-tuned models on human-scored data to evaluate LLM responses. Since our benchmark provides ground-truth binary labels, evaluation is straightforward. 3 Scholarly Novelty Benchmark Unlike the semantic novelty evaluated by the benchmarks from cognitive science (Section 2.1), novelty in...
+   Reference passage: ation of their abil- ity to assess research novelty. To address this gap, we introduce NovBench, the first large- scale benchmark designed to evaluate LLMs’ capability to generate novelty evaluations in support of human peer review. NovBench comprises 1,684 paper–review pairs from a leading NLP...
+
+   Evidence match 2
+   Similarity: 0.7894
+   Candidate page: Unknown
+   Reference page: 9
+   Candidate passage: To evaluate LLMs’ ability to assess novelty in scholarly publications, we introduce SchNovel, a benchmark consisting of 15,000 pairs of papers across six fields. We conducted extensive experiments to understand how various factors influence LLM performance on SchNovel. To enhance LLMs’ capability...
+   Reference passage: ess academic novelty. NovBench em- ploys four distinct dimensions to quantify evalua- tion quality, using a controlled and homogeneous setting to ensure reliability and isolate the novelty assessment task. We demonstrate the performance of both general-purpose and specialized LLMs in evaluating the...
+
+   Evidence match 3
+   Similarity: 0.7785
+   Candidate page: Unknown
+   Reference page: 2
+   Candidate passage: ’ ability to assess paper novelty. • We propose a novel method, RAG-Novelty, to enhance LLMs’ performance in assessing paper novelty. 2
+   Reference passage: recent advancements have broadly evaluated and improved the overall performance of LLMs in review generation. Despite this progress, their efficacy in assessing specific, fine-grained aspects of a paper (especially novelty) remains an area re- quiring further investigation. Novelty is recognized as...
+
+
+3. Reference: Think-Probe-Respond_Improving_Large_Language_Models_as_Judges_of_Research_Idea_Novelty.pdf
+   Strongest passage similarity: 0.7719
+
+   Evidence match 1
+   Similarity: 0.7719
+   Candidate page: Unknown
+   Reference page: 8
+   Candidate passage: AI-driven scientific discovery systems, such as autonomous lab platforms like Coscientist (Boiko et al., 2023), promise to accelerate research by synthesizing insights from vast literature. A critical bottleneck, however, lies in identifying which papers introduce truly novel concepts, a capability...
+   Reference passage: through the lens of state abstraction. In Advances in Neural Information Processing Systems, volume 37, pages 98009–98032. Curran Associates, Inc. Ethan Lin, Zhiyuan Peng, and Yi Fang. 2025. Evaluat- ing and enhancing large language models for novelty assessment in scholarly publications. In...
+
+   Evidence match 2
+   Similarity: 0.7569
+   Candidate page: Unknown
+   Reference page: 2
+   Candidate passage: ., 2023) fine-tuned models on human-scored data to evaluate LLM responses. Since our benchmark provides ground-truth binary labels, evaluation is straightforward. 3 Scholarly Novelty Benchmark Unlike the semantic novelty evaluated by the benchmarks from cognitive science (Section 2.1), novelty in...
+   Reference passage: gned novelty score. Given a research idea and its re- lated work, models must predict the novelty score ranging from 1 (not novel) to 5 (highly novel) and generate a textual justification grounded in compar- isons with prior work. 4 Miscalibration in LLM Novelty Judgments Although LLM novelty...
+
+   Evidence match 3
+   Similarity: 0.7533
+   Candidate page: Unknown
+   Reference page: 8
+   Candidate passage: essment battery (rcab). Creativity Testing Services. Mark A Runco and Garrett J Jaeger. 2012. The standard definition of creativity. Creativity research journal, 24(1):92–96. Sotaro Shibayama, Deyun Yin, and Kuniko Matsumoto. 2021. Measuring novelty in science with word embedding. PloS one,...
+   Reference passage: and Tom Hope. 2025. Literature-grounded novelty assessment of scientific ideas. In Proceedings of the Fifth Workshop on Schol- arly Document Processing (SDP 2025), pages 96– 113, Vienna, Austria. Association for Computational Linguistics. Chenglei Si, Diyi Yang, and Tatsunori Hashimoto. 2025. Can...
+
+
+4. Reference: paper 3.pdf
+   Strongest passage similarity: 0.7639
+
+   Evidence match 1
+   Similarity: 0.7639
+   Candidate page: Unknown
+   Reference page: 1
+   Candidate passage: Recent studies have evaluated creativity, where novelty is an important aspect, of large language models (LLMs) primarily from a semantic perspective, using benchmarks from cognitive science. However, assessing the novelty in scholarly publications, a critical facet of evaluating LLMs as scientific...
+   Reference passage: Automated Novelty Evaluation of Academic Paper: A Collaborative Approach Integrating Human Expertise and Large Language Models Wenqing Wu, Chengzhi Zhang∗, Yi Zhao aDepartment of Information Management, Nanjing University of Science and Technology, Nanjing, 210094, China Abstract Novelty is a...
+
+   Evidence match 2
+   Similarity: 0.7579
+   Candidate page: Unknown
+   Reference page: 31
+   Candidate passage: lished paper is assumed to be more novel. Additionally, we propose RAG-Novelty, a retrieval-augmented method that mirrors human peer review by grounding novelty assessment in the retrieved context. Extensive experiments provide insights into the capabilities of different LLMs to assess novelty and...
+   Reference passage: lieve that the collaboration between humans and LLMs can bring about novel research paradigms in the scientiﬁc community. In the future, we plan to collect data from a broader range of disciplines and journals to assess novelty since our current dataset is limited to the ﬁeld of computer science...
+
+   Evidence match 3
+   Similarity: 0.7492
+   Candidate page: Unknown
+   Reference page: 10
+   Candidate passage: review, particularly in high-prestige venues. Novel papers typically build upon existing research while introducing new ideas, methods, or insights, making novelty assessment heavily dependent on current and past trends in research. While LLMs have shown great capability in generating text and...
+   Reference passage: the current document and previous documents. In addition, Park and Simoﬀ(Park & Simoﬀ, 2014) presented a novelty iden- tiﬁcation approach grounded in a generative model. Within their methodology, the assessment of a paper’s novelty is contingent upon the likelihood of it being machine-generated....
+
+
+5. Reference: paper 1.pdf
+   Strongest passage similarity: 0.7599
+
+   Evidence match 1
+   Similarity: 0.7599
+   Candidate page: Unknown
+   Reference page: 9
+   Candidate passage: ., 2023) fine-tuned models on human-scored data to evaluate LLM responses. Since our benchmark provides ground-truth binary labels, evaluation is straightforward. 3 Scholarly Novelty Benchmark Unlike the semantic novelty evaluated by the benchmarks from cognitive science (Section 2.1), novelty in...
+   Reference passage: 7 Limitation The primary constraints of this paper are as follows: 1) The LLM-generated ideas and novelty scores are not guaranteed to be fully accurate or consistent, especially when the source prompts are subtle or ambiguous. Such noise in pseudo labels may affect the quality of retriever...
+
+   Evidence match 2
+   Similarity: 0.7473
+   Candidate page: Unknown
+   Reference page: 7
+   Candidate passage: ss the novelty of a paper with the information provided by our SchNovel, such as title, abstract, and other metadata excluding the whole paper, an expert human reviewer in the same field may accurately score the novelty, a junior human reviewer, however, is likely not confident of scoring the...
+   Reference passage: nts on idea retrieval tasks (RQ2) Baseline Methods For ND, we compared the pro- posed methods with several state-of-the-art base- lines and some variants of our method: URPC: Uzzi et al. (2013) propose measure novelty by iden- tifying unusually rare journal-pair combinations in a paper’s reference...
+
+   Evidence match 3
+   Similarity: 0.7420
+   Candidate page: Unknown
+   Reference page: 1
+   Candidate passage: AI-driven scientific discovery systems, such as autonomous lab platforms like Coscientist (Boiko et al., 2023), promise to accelerate research by synthesizing insights from vast literature. A critical bottleneck, however, lies in identifying which papers introduce truly novel concepts, a capability...
+   Reference passage: marketing and NLP domains. To construct the considerate datasets for ND, we propose to extract closure sets of papers based on their relationship, and then summarize their main ideas based on LLMs. To capture idea con- ception, we propose to train a lightweight re- triever by distilling the...
+
+
+6. Reference: Can_Large_Language_Models_Unlock_Novel_Scientific_Research_Ideas.pdf
+   Strongest passage similarity: 0.7380
+
+   Evidence match 1
+   Similarity: 0.7380
+   Candidate page: Unknown
+   Reference page: 9
+   Candidate passage: Recent studies have evaluated creativity, where novelty is an important aspect, of large language models (LLMs) primarily from a semantic perspective, using benchmarks from cognitive science. However, assessing the novelty in scholarly publications, a critical facet of evaluating LLMs as scientific...
+   Reference passage: nd GPT-4. The alignment of LLMs with the au- thors of generated ideas, and our human evaluation on relevance, novelty, and feasibility, reveal that al- though LLMs often produce non-novel and generic ideas, they have the potential to generate relevant and novel and diverse ideas to a significant...
+
+   Evidence match 2
+   Similarity: 0.7066
+   Candidate page: Unknown
+   Reference page: 9
+   Candidate passage: cs field with the start year s = 2023 with GPT-4o-mini. 2 4 6 8 10 0.4 0.5 0.6 0.7 0.8 Year Gap Accuracy 2019 2020 2021 2022 2023 Figure 4: Comparison of Start Years. The metrics above were obtained using Self-Reflection in the cs field with GPT-4o-mini. it easier for the model to make such a...
+   Reference passage: 5.5 Impact on Adding Background Knowledge We found that adding background knowledge re- duced the generation of generic or non-novel ideas and improved relevance and factual accuracy. How- ever, further research is needed to boost the novelty of generated ideas. We discuss this in details in the...
+
+   Evidence match 3
+   Similarity: 0.7038
+   Candidate page: Unknown
+   Reference page: 9
+   Candidate passage: essment battery (rcab). Creativity Testing Services. Mark A Runco and Garrett J Jaeger. 2012. The standard definition of creativity. Creativity research journal, 24(1):92–96. Sotaro Shibayama, Deyun Yin, and Kuniko Matsumoto. 2021. Measuring novelty in science with word embedding. PloS one,...
+   Reference passage: e details on Appendix K. 6 Conclusion and Future Work In conclusion, we present the first attempt to evaluate the potential of LLMs in generating fu- ture research ideas across five domains: Com- puter Science, Economics, Chemistry, Physics, and Medicine. Here, we presented the first systematic...
+
+
+7. Reference: Large_language_models_for_post-publication_research_evaluation_Evidence_from_expert_recommendations_.pdf
+   Strongest passage similarity: 0.7246
+
+   Evidence match 1
+   Similarity: 0.7246
+   Candidate page: Unknown
+   Reference page: 37
+   Candidate passage: To evaluate LLMs’ ability to assess novelty in scholarly publications, we introduce SchNovel, a benchmark consisting of 15,000 pairs of papers across six fields. We conducted extensive experiments to understand how various factors influence LLM performance on SchNovel. To enhance LLMs’ capability...
+   Reference passage: 20th International Conference on Scientometrics & Informetrics (ISSI 2025), Yerevan, Armenia. Wu, W., Zhang, C., & Zhao, Y. (2025c). Automated novelty evaluation of academic paper: A collaborative approach integrating human and large language model knowledge. Journal of the Association for...
+
+   Evidence match 2
+   Similarity: 0.6747
+   Candidate page: Unknown
+   Reference page: 2
+   Candidate passage: inputs in subsequent rounds of discussion. For Selfconsistency, we limit the max tokens so that the response is concise, as long reasoning for this task is unnecessary because we’re looking for consistency rather than depth. In both cases, we prompt the model to limit its output to 150 tokens to...
+   Reference passage: rpose and reasoning LLMs can support post-publication research evaluation, (2) the conditions and learning strategies under which LLMs can achieve reliable and acceptable performance, and (3) how LLM-based evaluations compare with established citation-based indicators. Accordingly, this study seeks...
+
+   Evidence match 3
+   Similarity: 0.6696
+   Candidate page: Unknown
+   Reference page: 4
+   Candidate passage: ns. 2.3 LLM Performance Evaluation Most existing studies (Summers-Stay et al., 2023; Stevenson et al., 2022; Guzik et al., 2023; Mednick, 1962) evaluate LLM performance on benchmarks (Section 2.1) using human assessments. For example, Guzik et al. (2023) evaluated LLM responses to the TTCT, which...
+   Reference passage: itations in inaccurate and subjective evaluations. More specifically, early investigations focused on task-specific performance. For example, Liu and Shah (2023) evaluated GPT-4 on structured reviewing tasks such as identifying factual errors, verifying checklist items, and selecting the stronger...
+
+
+8. Reference: Are_We_There_Yet_Revealing_the_Risks_of_Utilizing_Large_Language_Models_in_Scholarly_Peer_Review.pdf
+   Strongest passage similarity: 0.7159
+
+   Evidence match 1
+   Similarity: 0.7159
+   Candidate page: Unknown
+   Reference page: 16
+   Candidate passage: rty, Vishakh Padmakumar, Faeze Brahman, and Smaranda Muresan. 2023. Creativity support in the age of large language models: An empirical study involving emerging writers. CoRR, abs/2309.12570. Myra Cheng, Esin Durmus, and Dan Jurafsky. 2023. Marked personas: Using natural language prompts to...
+   Reference passage: Schramowski, Cigdem Turan, Nico Andersen, Constantin A Rothkopf, and Kristian Kersting. Large pre-trained language models contain human-like biases of what is right and wrong to do. Nature Machine Intelligence, 4(3):258–268, 2022. [32] Isabel O Gallegos, Ryan A Rossi, Joe Barrow, Md Mehrab Tanjim,...
+
+   Evidence match 2
+   Similarity: 0.6716
+   Candidate page: Unknown
+   Reference page: 13
+   Candidate passage: “trust” papers from top research universities. However, although we observed LLMs’ preference for choosing the top research university, the top research university experiments are undertaken without affiliation. This unexpected result raises questions about how LLMs process affiliation information,...
+   Reference passage: institutional bias, we focus on affiliations from leading universities and companies known for their contributions to computer science and artificial intelligence: • Universities, from the top four institutions in the QS Computer Science ranking [48]: MIT, Carnegie Mellon University, Stanford, and...
+
+   Evidence match 3
+   Similarity: 0.6337
+   Candidate page: Unknown
+   Reference page: 9
+   Candidate passage: to assess the novelty of research papers, we sampled a subset of articles from each field, denoted as dataset D = {(f, g, s, x, y, label)i}N i=1 where N = 15000, following the procedure outlined in Algorithm 1 in Appendix A.4, where f represent the field, x and y represent the paper ids, s...
+   Reference passage: Table 4: Averaged ratings of three review systems with varying input content. Papers with incomplete content (title, abstract, and introduction) could receive ratings that are comparable to papers with complete content, indicating an evident drawback of LLMs for serving as reviewers. Content LLM...
+
+
+9. Reference: Are_large_language_models_able_to_predict_highly_cited_papers_Evidence_from_statistical_publications.pdf
+   Strongest passage similarity: 0.7060
+
+   Evidence match 1
+   Similarity: 0.7060
+   Candidate page: Unknown
+   Reference page: 40
+   Candidate passage: Recent studies have evaluated creativity, where novelty is an important aspect, of large language models (LLMs) primarily from a semantic perspective, using benchmarks from cognitive science. However, assessing the novelty in scholarly publications, a critical facet of evaluating LLMs as scientific...
+   Reference passage: [53] I. L. Da Silva, H. Yan, L. Gui, Y. He, Graphmind: Interactive novelty assessment system for accelerating scientific discovery, arXiv preprint arXiv:2510.15706 (2025). [54] Y. Zhang, Y. Wang, K. Wang, Q. Z. Sheng, L. Yao, A. Mahmood, W. E. Zhang, R. Zhao, When large language models meet...
+
+   Evidence match 2
+   Similarity: 0.6763
+   Candidate page: Unknown
+   Reference page: 4
+   Candidate passage: review, particularly in high-prestige venues. Novel papers typically build upon existing research while introducing new ideas, methods, or insights, making novelty assessment heavily dependent on current and past trends in research. While LLMs have shown great capability in generating text and...
+   Reference passage: language understanding, reasoning, and capturing contextual information in diverse domains [15, 16, 17, 18]. In the field of text analysis, LLMs achieve notable success, including information extraction, summarization, topic mod- eling, sentiment analysis, and named entity recognition. Their...
+
+   Evidence match 3
+   Similarity: 0.6730
+   Candidate page: Unknown
+   Reference page: 8
+   Candidate passage: To evaluate LLMs’ ability to assess novelty in scholarly publications, we introduce SchNovel, a benchmark consisting of 15,000 pairs of papers across six fields. We conducted extensive experiments to understand how various factors influence LLM performance on SchNovel. To enhance LLMs’ capability...
+   Reference passage: LLMs offer several key advantages over tradi- tional methods. First, they extract meaningful signals from early-stage text. This capability is in accordance with expert assessments of research novelty through various prompting strategies [52, 21]. For instance, systems such as GraphMind support...
+
+
+10. Reference: Large_language_models_for_automated_scholarly_paper_review_A_survey.pdf
+   Strongest passage similarity: 0.6741
+
+   Evidence match 1
+   Similarity: 0.6741
+   Candidate page: Unknown
+   Reference page: 24
+   Candidate passage: inputs in subsequent rounds of discussion. For Selfconsistency, we limit the max tokens so that the response is concise, as long reasoning for this task is unnecessary because we’re looking for consistency rather than depth. In both cases, we prompt the model to limit its output to 150 tokens to...
+   Reference passage: n-making processes. 10.4. Exploring optimal strategies for LLM utilization Researchers have accumulated diverse experiences and developed various techniques through their work with LLMs. LLMs are evolving rapidly, often with providers offering multiple versions simultaneously, each varying in...
+
+   Evidence match 2
+   Similarity: 0.6575
+   Candidate page: Unknown
+   Reference page: 2
+   Candidate passage: uding basic prompts, instructive prompts, post-instructive prompts, and Chain of Thought (CoT) prompts. Stevenson et al. (2022) demonstrates that defining the role of LLMs as “scientist” can improve performance. Summers-Stay et al. (2023) improves the basic prompt method used in (Stevenson et al.,...
+   Reference passage: vast amounts of textual data, allowing them to learn intricate linguistic patterns and structures. As the scale of an LLM increases, so does its ability to comprehend nuanced language and perform sophisticated language-related tasks. With advancing technology, LLMs now support multimodal...
+
+   Evidence match 3
+   Similarity: 0.6409
+   Candidate page: Unknown
+   Reference page: 34
+   Candidate passage: thought reasoning in language models. In The Eleventh International Conference on Learning Representations, ICLR 2023, Kigali, Rwanda, May 1-5, 2023. OpenReview.net. Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. 2023....
+   Reference passage: models (LLMs). arXiv preprint arXiv:2412.12004, . Marvin, G., Hellen, N., Jjingo, D., & Nakatumba-Nabende, J. (2023). Prompt engineering in large language models. In ICDICI . doi:10.1007/978-981-99-7962-2_30. Matarazzo, A., & Torlone, R. (2025). A Survey on large language models with some insights...
+
+
+11. Reference: LARGE_LANGUAGE_MODEL_AND_HALLUCINATIONS_A_BIBLIOMETRIC_REVIEW.pdf
+   Strongest passage similarity: 0.6362
+
+   Evidence match 1
+   Similarity: 0.6362
+   Candidate page: Unknown
+   Reference page: 6
+   Candidate passage: inputs in subsequent rounds of discussion. For Selfconsistency, we limit the max tokens so that the response is concise, as long reasoning for this task is unnecessary because we’re looking for consistency rather than depth. In both cases, we prompt the model to limit its output to 150 tokens to...
+   Reference passage: s into standard LLM design, reducing the novelty of the topic. Alternatively, research may be transitioning toward more nuanced or applied subtopics beyond initial hallucination detection, such as regulatory frameworks or real-world case studies. Table 2: Publications by Years From 2023-2025 Year...
+
+   Evidence match 2
+   Similarity: 0.6348
+   Candidate page: Unknown
+   Reference page: 8
+   Candidate passage: d et al. J. Bragg. 2023. The semantic scholar open data platform. ArXiv, abs/2301.10140. Robert W Lissitz and Joseph L Willhoft. 1985. A methodological study of the torrance tests of creativity. Journal of Educational measurement, 22(1):1– 11. Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin...
+   Reference passage: Volume 10 Issue 59 (September 2025) PP.185-200 DOI 10.35631/IJEPC.1059014 192 Table 3: The Top 10 Most Cited Authors Authors Title Source title Cited by Kasneci E.; Sessler K.; Küchemann S.; Bannert M.; Dementieva D.; Fischer F.; Gasser U.; Groh G.; Günnemann S.; Hüllermeier E.; Krusche S.;...
+
+   Evidence match 3
+   Similarity: 0.6143
+   Candidate page: Unknown
+   Reference page: 1
+   Candidate passage: AI-driven scientific discovery systems, such as autonomous lab platforms like Coscientist (Boiko et al., 2023), promise to accelerate research by synthesizing insights from vast literature. A critical bottleneck, however, lies in identifying which papers introduce truly novel concepts, a capability...
+   Reference passage: ic landscape and research trends surrounding LLMs and hallucinations within the broader context of Artificial Intelligence (AI). Despite the growing relevance of these issues, the scholarly discourse remains fragmented, necessitating a comprehensive synthesis of the existing literature. To address...
+
+
+12. Reference: paper 2.pdf
+   Strongest passage similarity: 0.6237
+
+   Evidence match 1
+   Similarity: 0.6237
+   Candidate page: Unknown
+   Reference page: 18
+   Candidate passage: thought reasoning in language models. In The Eleventh International Conference on Learning Representations, ICLR 2023, Kigali, Rwanda, May 1-5, 2023. OpenReview.net. Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. 2023....
+   Reference passage: ng and question answering,” arXiv preprint arXiv:2402.07630, 2024. [85] L. Zha, J. Zhou, L. Li, R. Wang, Q. Huang, S. Yang, J. Yuan, C. Su, X. Li, A. Su et al., “Tablegpt: Towards unifying tables, nature language and commands into one gpt,” arXiv preprint arXiv:2307.08674, 2023. [86] M. Gaur, K....
+
+   Evidence match 2
+   Similarity: 0.6132
+   Candidate page: Unknown
+   Reference page: 18
+   Candidate passage: ss the novelty of a paper with the information provided by our SchNovel, such as title, abstract, and other metadata excluding the whole paper, an expert human reviewer in the same field may accurately score the novelty, a junior human reviewer, however, is likely not confident of scoring the...
+   Reference passage: v preprint arXiv:2310.16568, 2023. [69] H. Yang, Z. Li, Y. Zhang, J. Wang, N. Cheng, M. Li, and J. Xiao, “Prca: Fitting black-box large language models for retrieval question answer- ing via pluggable reward-driven contextual adapter,” arXiv preprint arXiv:2310.18347, 2023. [70] S. Zhuang, B. Liu,...
+
+   Evidence match 3
+   Similarity: 0.5950
+   Candidate page: Unknown
+   Reference page: 12
+   Candidate passage: LMs? • R5: What impact does the gap between the publication years of research papers have on LLMs’ performance? • R6: What are the effects of other metadata attributes on LLMs’ performance? • R7: Can RAG-Novelty outperform recent baselines? 50 2 4 6 8 10 0.4 0.5 0.6 0.7 Year Gap Accuracy Pointwise...
+   Reference passage: cally, RAG models assessments have centered on their execution in specific downstream tasks. These evaluations employ established metrics suitable to the tasks at hand. For instance, question answering evaluations might rely on EM and F1 scores [7], [45], [59], [72], whereas fact-checking tasks...
+
+
+
+LLM-ASSISTED PRELIMINARY ANALYSIS
+============================================================
+**Report on Candidate Paper**
+
+**1. Main contribution of the candidate paper**
+
+The main contribution of the candidate paper is the introduction of SchNovel, a benchmark designed to evaluate Large Language Models (LLMs) ability to assess novelty in scholarly publications. The authors propose RAG-Novelty, a retrieval-augmented method that mirrors human peer review by grounding novelty assessment in the retrieved context.
+
+**2. Similarities with existing research**
+
+The candidate paper shows similarities with existing research in the following areas:
+
+* The importance of assessing novelty in scholarly publications is emphasized, aligning with previous works such as [Think-Probe-Respond_Improving_Large_Language_Models_as_Judges_of_Research_Idea_Novelty.pdf] and [NovBench_Evaluating_Large_Language_Models_on_Academic_Paper_Novelty_Assessment.pdf].
+* The use of LLMs to analyze scientific texts is a common theme in recent studies, such as [GraphMind_Interactive_Novelty_Assessment_System_for_Accelerating_Scientific_Discovery.pdf] and [NovBench_Evaluating_Large_Language_Models_on_Academic_Paper_Novelty_Assessment.pdf].
+* The focus on improving LLMs' ability to assess novelty is also shared by previous research, such as [Think-Probe-Respond_Improving_Large_Language_Models_as_Judges_of_Research_Idea_Novelty.pdf] and [paper 3.pdf].
+
+**3. Meaningful differences**
+
+The candidate paper has several meaningful differences with existing research:
+
+* The proposed SchNovel benchmark is unique in its focus on assessing novelty in scholarly publications, whereas previous works have primarily focused on evaluating LLMs' ability to generate novelty evaluations in support of human peer review.
+* The use of RAG-Novelty, a retrieval-augmented method, is a new approach that differs from previous methods, such as those mentioned in [Think-Probe-Respond_Improving_Large_Language_Models_as_Judges_of_Research_Idea_Novelty.pdf] and [NovBench_Evaluating_Large_Language_Models_on_Academic_Paper_Novelty_Assessment.pdf].
+* The authors' emphasis on the importance of human expertise in novelty assessment is a distinct perspective that sets their work apart from previous research.
+
+**4. Potential research gaps**
+
+Potential research gaps in the candidate paper include:
+
+* The authors' claim that assessing novelty in scholarly publications is a critical facet of evaluating LLMs as scientific discovery assistants requires further exploration. While the authors have introduced a benchmark, more research is needed to fully understand the scope and limitations of SchNovel.
+* The proposed RAG-Novelty method relies on the assumption that retrieval-based approaches can effectively capture the nuances of human peer review. Further investigation is needed to confirm the effectiveness of this approach and to explore potential limitations.
+
+**5. Limitations and evidence requiring verification**
+
+The candidate paper's limitations and evidence requiring verification include:
+
+* The authors' claim that abstracts often omit important technical details and may not fully capture the novelty of the research is not explicitly supported by evidence. Further investigation is needed to confirm this assertion.
+* The authors' reliance on a small dataset of 15,000 pairs of papers across six fields may limit the generalizability of SchNovel. More extensive datasets are required to validate the benchmark's performance and to explore its applicability to a wider range of scholarly publications.
+* The authors' proposal of RAG-Novelty as a retrieval-augmented method requires further experimentation to confirm its effectiveness and to explore potential limitations.
+
+POTENTIAL RESEARCH-GAP REVIEW
+============================================================
+Use the retrieved evidence to investigate these questions. They are review prompts, not automatically discovered gaps.
+
+1. Objective: Does the candidate address a question not addressed by the retrieved papers?
+2. Methodology: Is there a meaningful methodological difference or improvement?
+3. Dataset: Does the candidate use new data, domains, or evaluation settings?
+4. Evaluation: Are there new experiments, metrics, or stronger comparisons?
+5. Contribution: What specific result or capability is supported by evidence but absent from the related work?
+
+LIMITATIONS
+------------------------------------------------------------
+The current index contains only 12 reference papers. Missing relevant literature can lead to misleading conclusions about novelty.
+A high similarity may indicate related work, shared terminology, or a common research problem. A low similarity does not prove novelty.
+An expert should verify the evidence before deciding whether the candidate makes an original contribution.
