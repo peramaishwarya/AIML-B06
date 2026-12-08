@@ -1,0 +1,221 @@
+{
+  "candidate_title": "Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications",
+  "search_query": "Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications",
+  "results_count": 21,
+  "ranking_method": "Sentence Transformer cosine similarity",
+  "model": "all-MiniLM-L6-v2",
+  "top_relevant_papers": [
+    {
+      "title": "NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment",
+      "abstract": "Novelty is a core requirement in academic publishing and a central focus of peer review, yet the growing volume of submissions has placed increasing pressure on human reviewers.While large language models (LLMs), including those fine-tuned on peer review data, have shown promising results in generating review comments, the absence of dedicated benchmarks has limited systematic evaluation of their ability to assess research novelty.To address this gap, we introduce NovBench, the first largescale benchmark designed to evaluate LLMs' capability to generate novelty evaluations in support of human peer review.NovBench comprises 1,684 paper-review pairs from a leading NLP conference, including novelty descriptions extracted from paper introductions and corresponding expert-written novelty evaluations.We focus on both sources because the introduction provides a standardized and explicit articulation of novelty claims, while expert-written novelty evaluations constitute one of the current gold standards of human judgment.Furthermore, we propose a fourdimensional evaluation framework (including Relevance, Correctness, Coverage, and Clarity) to assess the quality of LLM-generated novelty evaluations.Extensive experiments on both general and specialized LLMs under different prompting strategies reveal that current models exhibit limited understanding of scientific novelty, and that fine-tuned models often suffer from instruction-following deficiencies.Our findings underscore the need for targeted finetuning strategies that jointly improve novelty comprehension and instruction adherence.",
+      "year": 2026,
+      "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1607",
+      "openalex_id": "https://openalex.org/W7166877060",
+      "authors": [
+        "Wenqing Wu",
+        "Yi Zhao",
+        "Yuzhuo Wang",
+        "Siyou Li",
+        "Juexi Shao",
+        "Yunfei Long",
+        "Chengzhi Zhang"
+      ],
+      "venue": null,
+      "cited_by_count": 3,
+      "open_access": true,
+      "oa_url": "https://aclanthology.org/2026.findings-acl.1607.pdf",
+      "type": "conference-paper",
+      "semantic_similarity": 0.8171
+    },
+    {
+      "title": "GraphMind: Interactive Novelty Assessment System for Accelerating Scientific Discovery",
+      "abstract": "Large Language Models (LLMs) show strong reasoning and text generation capabilities, prompting their use in scientific literature analysis, including novelty assessment.While evaluating novelty of scientific papers is crucial for peer review, it requires extensive knowledge of related work, something not all reviewers have.While recent work on LLM-assisted scientific literature analysis supports literature comparison, existing approaches offer limited transparency and lack mechanisms for result traceability via an information retrieval module.To address this gap, we introduce GraphMind, an easy-to-use interactive web tool designed to assist users in evaluating the novelty of scientific papers or drafted ideas.Specially, Graph-Mind enables users to capture the main structure of a scientific paper, explore related ideas through various perspectives, and assess novelty via providing verifiable contextual insights.GraphMind enables users to annotate related papers through various relationships, and assess novelty with contextual insight.This tool integrates Semantic Scholar with LLMs to support annotation, classification of papers.This combination provides users with a rich, structured view of a scientific idea's core contributions and its connections to existing work.",
+      "year": 2025,
+      "doi": "https://doi.org/10.18653/v1/2025.emnlp-demos.21",
+      "openalex_id": "https://openalex.org/W4416037476",
+      "authors": [
+        "Italo Luis da Silva",
+        "Hanqi Yan",
+        "Lin Gui",
+        "Yulan He"
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)",
+      "cited_by_count": 0,
+      "open_access": true,
+      "oa_url": "https://aclanthology.org/2025.emnlp-demos.21.pdf",
+      "type": "conference-paper",
+      "semantic_similarity": 0.8097
+    },
+    {
+      "title": "Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty",
+      "abstract": "Automated novelty judgment can accelerate scientific discovery by enabling efficient evaluation, refinement, and comparison of research ideas. While large language models are increasingly adopted for this task, we investigate a previously overlooked limitation in their judgment capabilities: despite generating reasoning rationales that closely mirror those of human experts, their final novelty judgments often diverge substantially. We demonstrate that this miscalibration stems from a systematic bias towards judging ideas as \"medium novel\". To mitigate this, we propose Think-Probe-Respond (TPR), a lightweight approach that probes latent novelty judgments from hidden states during the reasoning phase and uses the probed judgments to condition the final response. Across strong baselines, TPR improves novelty judgment performance by 22.30% and successfully mitigates the prevalent \"medium novelty\" bias.",
+      "year": 2026,
+      "doi": "https://doi.org/10.48550/arxiv.2608.25660",
+      "openalex_id": "https://openalex.org/W7204474156",
+      "authors": [
+        "Tim Schopf",
+        "Tobias Schreieder",
+        "Akiko Aizawa"
+      ],
+      "venue": "arXiv (Cornell University)",
+      "cited_by_count": 0,
+      "open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2608.25660",
+      "type": "preprint",
+      "semantic_similarity": 0.7093
+    },
+    {
+      "title": "Can Large Language Models Unlock Novel Scientific Research Ideas?",
+      "abstract": "The widespread adoption of Large Language Models (LLMs) and publicly available ChatGPT have marked a significant turning point in the integration of Artificial Intelligence (AI) into people's everyday lives. This study examines the ability of Large Language Models (LLMs) to generate future research ideas from scientific papers. Unlike tasks such as summarization or translation, idea generation lacks a clearly defined reference set or structure, making manual evaluation the default standard. However, human evaluation in this setting is extremely challenging ie: it requires substantial domain expertise, contextual understanding of the paper, and awareness of the current research landscape. This makes it time-consuming, costly, and fundamentally non-scalable, particularly as new LLMs are being released at a rapid pace. Currently, there is no automated evaluation metric specifically designed for this task. To address this gap, we propose two automated evaluation metrics: Idea Alignment Score (IAScore) and Idea Distinctness Index. We further conducted human evaluation to assess the novelty, relevance, and feasibility of the generated future research ideas. This investigation offers insights into the evolving role of LLMs in idea generation, highlighting both its capability and limitations. Our work contributes to the ongoing efforts in evaluating and utilizing language models for generating future research ideas. We make our datasets and codes publicly available",
+      "year": 2024,
+      "doi": "https://doi.org/10.48550/arxiv.2409.06185",
+      "openalex_id": "https://openalex.org/W4403593162",
+      "authors": [
+        "Sandeep Kumar",
+        "Tirthankar Ghosal",
+        "Goyal, Vinayak",
+        "Asif Ekbal"
+      ],
+      "venue": "arXiv (Cornell University)",
+      "cited_by_count": 2,
+      "open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2409.06185",
+      "type": "preprint",
+      "semantic_similarity": 0.654
+    },
+    {
+      "title": "Large language models for post-publication research evaluation: Evidence from expert recommendations and citation indicators",
+      "abstract": "Assessing the quality of scientific research is essential for scholarly communication, yet widely used approaches face limitations in scalability, subjectivity, and time delay. Recent advances in large language models (LLMs) offer new opportunities for automated research evaluation based on textual content. This study examines whether LLMs can support post-publication peer review tasks by benchmarking their outputs against expert judgments and citation-based indicators. Two evaluation tasks are constructed using articles from the H1 Connect platform: identifying high-quality articles and performing finer-grained evaluation including article rating, merit classification, and expert style commenting. Multiple model families, including BERT models, general-purpose LLMs, and reasoning oriented LLMs, are evaluated under multiple learning strategies. Results show that LLMs perform well in coarse grained evaluation tasks, achieving accuracy above 0.8 in identifying highly recommended articles. However, performance decreases substantially in fine-grained rating tasks. Few-shot prompting improves performance over zero-shot settings, while supervised fine-tuning produces the strongest and most balanced results. Retrieval augmented prompting improves classification accuracy in some cases but does not consistently strengthen alignment with citation indicators. The overall correlations between model outputs and citation indicators remain positive but moderate.",
+      "year": 2026,
+      "doi": null,
+      "openalex_id": "https://openalex.org/W7155245446",
+      "authors": [
+        "Mengjia Wu",
+        "Yi Zhang",
+        "Robin Haunschild",
+        "Lutz Bornmann"
+      ],
+      "venue": "arXiv (Cornell University)",
+      "cited_by_count": 0,
+      "open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2604.16387",
+      "type": "preprint",
+      "semantic_similarity": 0.6219
+    },
+    {
+      "title": "Large language models for automated scholarly paper review: A survey",
+      "abstract": "",
+      "year": 2025,
+      "doi": "https://doi.org/10.1016/j.inffus.2025.103332",
+      "openalex_id": "https://openalex.org/W4410883332",
+      "authors": [
+        "Zhenzhen Zhuang",
+        "Jiandong Chen",
+        "Hongfeng Xu",
+        "Yuwen Jiang",
+        "Jialiang Lin"
+      ],
+      "venue": "Information Fusion",
+      "cited_by_count": 33,
+      "open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2501.10326",
+      "type": "article",
+      "semantic_similarity": 0.5805
+    },
+    {
+      "title": "Are We There Yet? Revealing the Risks of Utilizing Large Language Models in Scholarly Peer Review",
+      "abstract": "Scholarly peer review is a cornerstone of scientific advancement, but the system is under strain due to increasing manuscript submissions and the labor-intensive nature of the process. Recent advancements in large language models (LLMs) have led to their integration into peer review, with promising results such as substantial overlaps between LLM- and human-generated reviews. However, the unchecked adoption of LLMs poses significant risks to the integrity of the peer review system. In this study, we comprehensively analyze the vulnerabilities of LLM-generated reviews by focusing on manipulation and inherent flaws. Our experiments show that injecting covert deliberate content into manuscripts allows authors to explicitly manipulate LLM reviews, leading to inflated ratings and reduced alignment with human reviews. In a simulation, we find that manipulating 5% of the reviews could potentially cause 12% of the papers to lose their position in the top 30% rankings. Implicit manipulation, where authors strategically highlight minor limitations in their papers, further demonstrates LLMs' susceptibility compared to human reviewers, with a 4.5 times higher consistency with disclosed limitations. Additionally, LLMs exhibit inherent flaws, such as potentially assigning higher ratings to incomplete papers compared to full papers and favoring well-known authors in single-blind review process. These findings highlight the risks of over-reliance on LLMs in peer review, underscoring that we are not yet ready for widespread adoption and emphasizing the need for robust safeguards.",
+      "year": 2024,
+      "doi": "https://doi.org/10.48550/arxiv.2412.01708",
+      "openalex_id": "https://openalex.org/W4405035007",
+      "authors": [
+        "Ye, Rui",
+        "Xianghe Pang",
+        "Jingyi Chai",
+        "Jiaao Chen",
+        "Zhenfei Yin",
+        "Xiang, Zhen",
+        "Xiaowen Dong",
+        "Jing Bo Shao",
+        "Siheng Chen"
+      ],
+      "venue": "arXiv (Cornell University)",
+      "cited_by_count": 9,
+      "open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2412.01708",
+      "type": "preprint",
+      "semantic_similarity": 0.5761
+    },
+    {
+      "title": "Exploring the role of large language models in the scientific method: from hypothesis to discovery",
+      "abstract": "Abstract We review how Large Language Models (LLMs) are redefining the scientific method and explore their potential applications across different stages of the scientific cycle, from hypothesis testing to discovery. We conclude that, for LLMs to serve as relevant and effective creative engines and productivity enhancers, their deep integration into all steps of the scientific process should be pursued in collaboration and alignment with human scientific goals, with clear evaluation metrics.",
+      "year": 2025,
+      "doi": "https://doi.org/10.1038/s44387-025-00019-5",
+      "openalex_id": "https://openalex.org/W4412954363",
+      "authors": [
+        "Yanbo Zhang",
+        "Sumeer Ahmad Khan",
+        "Adnan Mahmud",
+        "Huck Yang",
+        "Alexander Lavin",
+        "Michael G. Levin",
+        "Jeremy Graham Frey",
+        "Jared Dunnmon",
+        "James Evans",
+        "Alan Bundy",
+        "Sašo Džeroski",
+        "Jesper N. Tegner",
+        "Héctor Zenil"
+      ],
+      "venue": "npj Artificial Intelligence",
+      "cited_by_count": 87,
+      "open_access": true,
+      "oa_url": "https://www.nature.com/articles/s44387-025-00019-5.pdf",
+      "type": "article",
+      "semantic_similarity": 0.5436
+    },
+    {
+      "title": "LARGE LANGUAGE MODEL AND HALLUCINATIONS: A BIBLIOMETRIC REVIEW",
+      "abstract": "The rapid advancement and widespread adoption of Large Language Models (LLMs) have spurred increasing interest in understanding their capabilities and limitations, particularly the phenomenon of \"hallucination\"—the generation of plausible yet factually incorrect information. This bibliometric review aims to map the scientific landscape and research trends surrounding LLMs and hallucinations within the broader context of Artificial Intelligence (AI). Despite the growing relevance of these issues, the scholarly discourse remains fragmented, necessitating a comprehensive synthesis of the existing literature. To address this gap, we conducted a systematic search using the keywords “LLM,” “hallucination,” and “AI” across the Scopus database. The resulting dataset, comprising 513 relevant publications, was cleaned and standardised using OpenRefine. Further analysis was conducted using Scopus Analyser to identify publication trends, citation patterns, and prolific contributors. Meanwhile, VOSviewer software was employed to construct co-authorship networks, keyword co-occurrence maps, and thematic clusters. The analysis revealed a marked increase in publications post-2020, with a significant concentration of research in computer science, linguistics, and ethics. Keyword mapping highlighted emerging themes such as factual consistency, trustworthiness, and prompt engineering. Co-authorship networks revealed a growing yet still loosely connected research community. These findings suggest that while interest in LLM hallucinations is rising, there is a need for deeper interdisciplinary collaboration and more rigorous evaluation frameworks. This study provides a foundational overview of the current research landscape and identifies critical directions for future investigation, especially in mitigating hallucinations and enhancing the reliability of LLM-generated content.",
+      "year": 2025,
+      "doi": "https://doi.org/10.35631/ijepc.1059014",
+      "openalex_id": "https://openalex.org/W4416060819",
+      "authors": [
+        "Nur Emma Mustaffa",
+        "Ke En Lai",
+        "Norhazren Izatie Mohd",
+        "Fuziah Ismail",
+        "Nurshikin Mohamad Shukery",
+        "Siti Rahmah Omar",
+        "Hamidah Kamarden",
+        "Nur Hidayah Abd Rahman"
+      ],
+      "venue": "International Journal of Education Psychology and Counseling",
+      "cited_by_count": 0,
+      "open_access": true,
+      "oa_url": "https://gaexcellence.com/ijepc/article/download/5647/5200",
+      "type": "article",
+      "semantic_similarity": 0.5357
+    },
+    {
+      "title": "Are large language models able to predict highly cited papers? Evidence from statistical publications",
+      "abstract": "",
+      "year": 2026,
+      "doi": "https://doi.org/10.1007/s11192-026-05839-z",
+      "openalex_id": "https://openalex.org/W7125281554",
+      "authors": [
+        "Zhanshuo Ye",
+        "Yiming Hou",
+        "Rui Pan",
+        "Tianchen Gao",
+        "Hansheng Wang"
+      ],
+      "venue": "Scientometrics",
+      "cited_by_count": 0,
+      "open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2601.13627",
+      "type": "article",
+      "semantic_similarity": 0.5275
+    }
+  ]
+}
